@@ -1,0 +1,4 @@
+# DataGenius AI edge functions
+
+[functions.ai-analyst]
+verify_jwt = true
